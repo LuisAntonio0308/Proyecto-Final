@@ -1,0 +1,18 @@
+Pedido 1 (Ana): ATENDIDO S/ 5.50
+Pedido 2 (Luis): ATENDIDO S/ 17.03
+Pedido 3 (Rosa): RECHAZADO vencido P04
+Pedido 4 (Mario): RECHAZADO sin stock P03
+Pedido 5 (Ines): RECHAZADO no existe P09
+Pedido 6 (Teo): ATENDIDO S/ 25.98
+Ingresos: S/ 48.51
+--- Mas vendidos ---
+1. Pan 12
+2. Cafe 5
+3. Leche 4
+4. Queso 3
+--- Agotados ---
+P05 Queso
+--- Combos ---
+C01 Desayuno S/ 5.94 disponibles=2
+C02 Familiar S/ 17.03 disponibles=0
+C03 Lonchera S/ 1.71 disponibles=0

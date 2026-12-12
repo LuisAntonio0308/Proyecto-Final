@@ -1,0 +1,18 @@
+Pedido 1 (Ana): ATENDIDO S/ 15.70
+Pedido 2 (Luis): ATENDIDO S/ 18.89
+Pedido 3 (Rosa): ATENDIDO S/ 16.45
+Pedido 4 (Teo): ATENDIDO S/ 28.00
+Ingresos: S/ 79.04
+--- Mas vendidos ---
+1. Pan 6
+2. Leche 4
+3. Queso 2
+4. Yogurt 2
+5. Gelatina 1
+6. Miel 1
+--- Agotados ---
+ninguno
+--- Combos ---
+C01 Base S/ 4.23 disponibles=2
+C02 Medio S/ 10.99 disponibles=2
+C03 Grande S/ 18.89 disponibles=2

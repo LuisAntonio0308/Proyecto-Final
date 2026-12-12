@@ -1,0 +1,10 @@
+Pedido 1 (Wim): RECHAZADO no existe P99
+Pedido 2 (Zoe): RECHAZADO vencido P03
+Pedido 3 (Max): RECHAZADO sin stock P01
+Ingresos: S/ 0.00
+--- Mas vendidos ---
+ninguno
+--- Agotados ---
+ninguno
+--- Combos ---
+ninguno
